@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORDIC ROSE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <a href="#">NORDIC ROSE</a>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="#blog">BLOG</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">LINKS</a></li>
+        <li><a href="#">PROJECTS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <div>
+      <img src="./head.png" alt="" id="image1" />
+      <h3>A few words about this blog <br>platform, Ghost and how this<br> site was made</h3>
+      <p>Why Ghost (& Figma) instead of Medium, WordPress or other options?</p>
+      <hr />
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>All Articles</h2>
+    <div class="grid-wrapper">
+      <div class="card-grid">
+        <img src="./image/1st.png" alt="Article 1" />
+        <p>Here are some things you should know regarding how we work.</p>
+      </div>
+      <div class="card-grid">
+        <img src="./image/2nd.png" alt="Article 2" />
+        <p>This is how we manage our projects remotely with ease and speed.</p>
+      </div>
+      <div class="card-grid">
+        <img src="./image/3rd.png" alt="Article 3" />
+        <p>What makes our remote team productive and creative at the same time.</p>
+      </div>
+      <div class="card-grid">
+        <img src="./image/4th.png" alt="Article 4" />
+        <p>Tools we love using in product design and strategy planning.</p>
+      </div>
+      <div class="card-grid">
+        <img src="./image/5th.png" alt="Article 5" />
+        <p>Behind the scenes of our creative process and decision making.</p>
+      </div>
+      <div class="card-grid">
+        <img src="./image/6th.png" alt="Article 6" />
+        <p>Meet the minds behind our products — remote, driven and focused.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="services">
+      <span>Digital product design</span>
+      <span>Remote work</span>
+      <span>UX design</span>
+      <span>Distributed teams</span>
+      <span>Creativity</span>
+      <span>Strategy</span>
+      <span>Suspense</span>
+      <span>Growth</span>
+    </div>
+
+    <div class="footer">
+      <h3>NORDIC ROSE</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda animi ex incidunt culpa tenetur tempora ea, reiciendis eveniet labore fuga modi, laudantium sed veritatis.</p>
+      <ul>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">RSS</a></li>
+      </ul>
+    </div>
+
+    <div class="copy-right">
+      © 2012–2020 Nordic Rose Co. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navbar = document.querySelector('.navbar');
+
+    hamburger.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
